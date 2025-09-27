@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WaterWizards | AQUANEXUS</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<script defer src="script.js"></script>
+<!-- Leaflet CSS (for map) -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+<!-- Header -->
+<header>
+<img src="assets/logo.svg" alt="WaterWizards Logo" class="logo">
+<h1>WaterWizards</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#tech">Technology</a>
+<a href="#prototype">Prototype</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+<h2>AQUANEXUS: Intelligent Circular Water Ecosystem</h2>
+<p>AI-driven grey water treatment & smart wetland hydration.</p>
+</section>
+
+<!-- Live Counters -->
+<section class="stats">
+<div><span id="wasteSaved">0</span> L Water Saved</div>
+<div><span id="energySaved">0</span> kWh Energy Saved</div>
+<div><span id="carbonReduced">0</span> kg CO₂ Reduced</div>
+</section>
+
+<!-- Map -->
+<section class="map-section">
+<h2>Live Smart Water Zones</h2>
+<div id="map"></div>
+</section>
+
+<!-- About -->
+<section id="about">
+<h2>Solution Overview</h2>
+<ul>
+<li>AI-driven grey water treatment & routing system</li>
+<li>Real-time decision making for reuse or wetland support</li>
+<li>IoT-enabled smart water management</li>
+</ul>
+</section>
+
+<!-- Technology Stack -->
+<section id="tech">
+<h2>Technology Stack</h2>
+<p><b>Software:</b> Python + TensorFlow, React.js, Node.js, PostgreSQL</p>
+<p><b>Hardware:</b> Raspberry Pi, IoT Sensors, Smart Valves, Solar modules</p>
+</section>
+
+<!-- Prototype -->
+<section id="prototype">
+<h2>Working Prototype</h2>
+<p>3-stage filtration, automated valves, live dashboard, mobile alerts.</p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Email: <a href="mailto:abhishekyadav9214713196@gmail.com">abhishekyadav9214713196@gmail.com</a></p>
+<p>Phone: <a href="tel:+919214713196">+91 92147 13196</a></p>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>© 2025 WaterWizards | Built for AQUANEXUS Project</p>
+</footer>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</body>
+</html>
